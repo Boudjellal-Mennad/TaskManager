@@ -9,6 +9,7 @@ int main()
 
     ShowTasks();
     AddTask();
+    SaveTask();
     
     return 0;
 }

@@ -12,3 +12,8 @@ void AddTask()
 {
     cout << "Task added successfully." << endl;
 }
+
+void SaveTask()
+{
+    cout << "Task saved successfully." << endl;
+}
