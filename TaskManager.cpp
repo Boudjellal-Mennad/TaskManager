@@ -17,3 +17,8 @@ void SaveTask()
 {
     cout << "Task saved successfully." << endl;
 }
+
+void DeleteTask()
+{
+    cout << "Task deleted successfully." << endl;
+}
